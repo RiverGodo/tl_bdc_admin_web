@@ -1,0 +1,23 @@
+.m-t{
+  margin-top:15px;
+}
+.m-b{
+  margin-bottom:15px;
+}
+.m-l{
+  margin-left:15px;
+}
+.m-r{
+  margin-right:15px;
+}
+.f-r{
+  float: right;
+}
+.f-l{
+  float: left;
+}
+
+/* 表格底部分页和相关按钮容器高度 */
+.needTableFooterHeight{
+  min-height: 32px;
+}

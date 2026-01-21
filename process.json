@@ -1,0 +1,11 @@
+{
+  "apps" : [{
+    "name":"tlw-tszz-admin",
+    "script"    : "server.js",
+    "exec_mode" : "fork" ,
+    "env": {
+      "PORT":7030,
+      "NODE_ENV": "production"
+    }
+  }]
+}
